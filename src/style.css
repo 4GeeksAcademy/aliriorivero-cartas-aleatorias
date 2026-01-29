@@ -3,3 +3,33 @@
 body{
     background: white;
 }
+
+.card {
+  width: 400px;
+  height: 550px;
+  margin: 0 auto;
+  margin-top: 50px;
+  border-radius: 15px;
+  background: white;
+  padding: 5px 20px 5px 20px;;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.pinta-superior {
+  font-size: 60px;
+}
+
+.valor-central {
+  font-size: 180px;
+  text-align: center;
+  line-height: 1;
+  font-family: 'Macondo', serif;
+}
+
+.pinta-inferior {
+  font-size: 60px;
+  transform: rotate(180deg);
+  align-self: flex-end;
+  }
